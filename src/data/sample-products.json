@@ -1,5 +1,88 @@
 [
   {
+    "id": 379,
+    "name": "Meja Makan Hiroshima Marmer Kombinasi Kayu Jati",
+    "slug": "meja-makan-hiroshima-marmer-kombinasi-kayu-jati",
+    "description": "<p>Meja Makan Set Kayu Jati Top Marmer – Elegan dan Tahan Lama untuk Ruang Makan Anda</p>\n<p>Hadirkan nuansa mewah dan hangat di ruang makan dengan Meja Makan Set Kayu Jati Top Marmer. Dibuat dengan kombinasi material premium yaitu marmer lokal berkualitas dan kayu jati solid pilihan, set meja makan ini tidak hanya indah dipandang, tetapi juga kokoh serta tahan lama.</p>\n<h1>Spesifikasi Produk:</h1>\n<p>Dimensi Meja: Panjang 140 cm x Lebar 80 cm x Tinggi 75 cm</p>\n<p>Top Table: Marmer lokal berkualitas dengan tampilan elegan</p>\n<p>Material Kayu: Kayu jati solid pilihan, kuat dan awet</p>\n<p>Kursi: 4 kursi Hiroshima, nyaman dan stylish untuk digunakan sehari-hari</p>\n<p>Pilihan Warna Kayu: Walnut, Salak, Black</p>\n<p>Finishing: Doff (Matte) atau Glossy (bisa disesuaikan dengan permintaan)</p>\n<p>Dudukan Kursi: Vienna / Oscar (bisa request sesuai keinginan)</p>\n<p>Warna Dudukan Kursi: By request, tuliskan pada catatan saat pemesanan</p>\n<h1>note:</h1>\n<p>HARGA BELUM TERMASUK ONKOS KIRIM</p>\n<p>pengiriman barang menggunakan ekspedisi dari jepara, sedangkan invoice pemesanan akan dikirim melalui pengiriman yang disediakan.</p>\n<p>info selengkapnya hubungi admin</p>\n<h1>Kelebihan Produk:</h1>\n<p>Desain elegan minimalis yang cocok untuk berbagai konsep ruang makan</p>\n<p>Material premium: marmer yang kuat dan kayu jati solid yang awet bertahun-tahun</p>\n<p>Finishing halus dan rapi, tersedia pilihan sesuai selera Anda</p>\n<p>Kursi Hiroshima ergonomis, memberikan kenyamanan saat duduk lama</p>\n<p>Custom warna finishing dan dudukan kursi sesuai kebutuhan</p>\n<p>Informasi Pengiriman &amp; Perakitan:</p>\n<p>Produk dikirim menggunakan jasa ekspedisi khusus furniture.</p>\n<p>Barang akan dikirim dalam kondisi knockdown (belum terpasang sepenuhnya) untuk memudahkan proses pengiriman.</p>\n<p>Perakitan akan dilakukan oleh tim ekspedisi di tempat tujuan, sehingga pembeli tidak perlu khawatir soal pemasangan.</p>\n<p>Pastikan area penerimaan cukup luas agar proses perakitan lebih mudah dan cepat.</p>\n<h1>Cocok Untuk:</h1>\n<p>Ruang makan keluarga</p>\n<p>Rumah dengan konsep minimalis maupun modern klasik</p>\n<p>Restoran atau kafe yang mengutamakan kenyamanan dan tampilan elegan</p>\n<p>Dengan set meja makan ini, momen makan bersama keluarga akan terasa lebih hangat, nyaman, dan penuh gaya.</p>\n",
+    "short_description": "Meja Makan Set Kayu Jati Top Marmer – Elegan dan Tahan Lama untuk Ruang Makan Anda\nHadirkan nuansa mewah dan hangat di ruang makan dengan Meja Makan S",
+    "images": [
+      {
+        "src": "/images/products/meja-makan-hiroshima-marmer-kombinasi-kayu-jati-1.png",
+        "alt": "Meja Makan Hiroshima Marmer Kombinasi Kayu Jati"
+      },
+      {
+        "src": "/images/products/meja-makan-hiroshima-marmer-kombinasi-kayu-jati-2.png",
+        "alt": "Meja Makan Hiroshima Marmer Kombinasi Kayu Jati"
+      },
+      {
+        "src": "/images/products/meja-makan-hiroshima-marmer-kombinasi-kayu-jati-3.png",
+        "alt": "Meja Makan Hiroshima Marmer Kombinasi Kayu Jati"
+      },
+      {
+        "src": "/images/products/meja-makan-hiroshima-marmer-kombinasi-kayu-jati-4.png",
+        "alt": "Meja Makan Hiroshima Marmer Kombinasi Kayu Jati"
+      },
+      {
+        "src": "/images/products/meja-makan-hiroshima-marmer-kombinasi-kayu-jati-5.png",
+        "alt": "Meja Makan Hiroshima Marmer Kombinasi Kayu Jati"
+      },
+      {
+        "src": "/images/products/meja-makan-hiroshima-marmer-kombinasi-kayu-jati-6.png",
+        "alt": "Meja Makan Hiroshima Marmer Kombinasi Kayu Jati"
+      }
+    ],
+    "price": "5500000",
+    "regular_price": "5500000",
+    "on_sale": false,
+    "categories": [
+      {
+        "id": 23,
+        "name": "Ruang Makan",
+        "slug": "ruang-makan"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Warna",
+        "options": [
+          "Natural",
+          "Wallnut",
+          "Hitam"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "id": 390,
+        "price": "5500000",
+        "regular_price": "5500000",
+        "on_sale": false,
+        "attributes": {
+          "warna": "Hitam"
+        }
+      },
+      {
+        "id": 389,
+        "price": "5500000",
+        "regular_price": "5500000",
+        "on_sale": false,
+        "attributes": {
+          "warna": "Wallnut"
+        }
+      },
+      {
+        "id": 388,
+        "price": "5500000",
+        "regular_price": "5500000",
+        "on_sale": false,
+        "attributes": {
+          "warna": "Natural"
+        }
+      }
+    ],
+    "stockStatus": "instock"
+  },
+  {
     "id": 360,
     "name": "Jendela Kusen Bulat Dark Brown A",
     "slug": "jendela-kusen-bulat-dark-brown-a",
